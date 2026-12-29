@@ -75,14 +75,20 @@
         {% endif %}
 
         {% if site.twitter %}
-        <a style="margin: 0 0 0 0" href="{{ site.twitter }}">
+        <a style="margin: 0 5px 0 0" href="{{ site.twitter }}">
           <i class="fab fa-x-twitter"></i>
         </a>
         {% endif %}
 
         {% if site.photo_wall %}
-        <a style="margin: 0 5px 0 0" href="{{ site.photo_wall }}">
+        <a style="margin: 0 5px 0 0" href="{{ site.photo_wall }}" target="_blank" rel="noopener">
           <i class="fa-solid fa-camera"></i>
+        </a>
+        {% endif %}
+
+        {% if site.instagram %}
+        <a style="margin: 0 0 0 0" href="{{ site.instagram }}" target="_blank" rel="noopener">
+          <i class="fab fa-instagram"></i>
         </a>
         {% endif %}
         </div>

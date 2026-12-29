@@ -16,7 +16,8 @@ cv_link: assets/files/cv.pdf
 github_link: https://github.com/bmazoure
 linkedin: http://linkedin.com/in/bogdanmazoure/
 twitter: http://twitter.com/bogdan_mazoure
-photo_wall: /photography/
+photo_wall: https://photo.bogdanmazoure.io
+instagram: https://www.instagram.com/bmazoure/
 
 # Images (e.g., your profile picture and your website's favicon)
 # "favicon" and "favicon_dark" are used for the light and dark modes, respectively.
